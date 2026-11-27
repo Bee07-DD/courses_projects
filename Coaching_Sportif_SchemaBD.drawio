@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="PZs7xnkppTxTkhPWnA9_" name="Page-1">
-    <mxGraphModel dx="1607" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2571" dy="1525" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="8x_tvhSQCcC7PJcr2Jv3-0" />
         <mxCell id="8x_tvhSQCcC7PJcr2Jv3-1" parent="8x_tvhSQCcC7PJcr2Jv3-0" />
@@ -509,7 +509,7 @@
           <mxGeometry height="24" width="135" x="135" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-168" parent="8x_tvhSQCcC7PJcr2Jv3-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=34;horizontalStack=0;resizeLast=1;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#1ABC9C;strokeColor=#2D3748;fontColor=#FFFFFF;fontStyle=1;fontSize=12;rounded=1;arcSize=6;" value="MUSCLE" vertex="1">
-          <mxGeometry height="106" width="270" x="2680" y="787" as="geometry" />
+          <mxGeometry height="106" width="270" x="2320" y="1169" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-169" parent="cfHFRaW0xFp3bBvrBKP4-168" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=#FFFFFF;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=#CBD5E1;" value="" vertex="1">
           <mxGeometry height="24" width="270" y="34" as="geometry" />
@@ -539,7 +539,7 @@
           <mxGeometry height="24" width="135" x="135" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-200" parent="8x_tvhSQCcC7PJcr2Jv3-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=34;horizontalStack=0;resizeLast=1;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#1ABC9C;strokeColor=#2D3748;fontColor=#FFFFFF;fontStyle=1;fontSize=12;rounded=1;arcSize=6;" value="EXERCICE_MUSCLE" vertex="1">
-          <mxGeometry height="106" width="270" x="2522" y="1035" as="geometry" />
+          <mxGeometry height="106" width="270" x="2010" y="928" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-201" parent="cfHFRaW0xFp3bBvrBKP4-200" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=#FFFFFF;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=#CBD5E1;" value="" vertex="1">
           <mxGeometry height="24" width="270" y="34" as="geometry" />
@@ -797,7 +797,7 @@
           <mxGeometry height="24" width="135" x="135" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-286" parent="8x_tvhSQCcC7PJcr2Jv3-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=34;horizontalStack=0;resizeLast=1;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#2D3748;fontColor=#FFFFFF;fontStyle=1;fontSize=12;rounded=1;arcSize=6;" value="SUCCES" vertex="1">
-          <mxGeometry height="178" width="270" x="557" y="2360" as="geometry" />
+          <mxGeometry height="178" width="270" x="2090" y="1480" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-287" parent="cfHFRaW0xFp3bBvrBKP4-286" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=#FFFFFF;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=#CBD5E1;" value="" vertex="1">
           <mxGeometry height="24" width="270" y="34" as="geometry" />
@@ -854,7 +854,7 @@
           <mxGeometry height="24" width="135" x="135" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-305" parent="8x_tvhSQCcC7PJcr2Jv3-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=34;horizontalStack=0;resizeLast=1;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#2D3748;fontColor=#FFFFFF;fontStyle=1;fontSize=12;rounded=1;arcSize=6;" value="SPORTIF_SUCCES" vertex="1">
-          <mxGeometry height="106" width="270" x="1000" y="2160" as="geometry" />
+          <mxGeometry height="106" width="270" x="1960" y="1145" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-306" parent="cfHFRaW0xFp3bBvrBKP4-305" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=#FFFFFF;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=#CBD5E1;" value="" vertex="1">
           <mxGeometry height="24" width="270" y="34" as="geometry" />
@@ -884,7 +884,7 @@
           <mxGeometry height="24" width="135" x="135" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-315" parent="8x_tvhSQCcC7PJcr2Jv3-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=34;horizontalStack=0;resizeLast=1;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#2D3748;fontColor=#FFFFFF;fontStyle=1;fontSize=12;rounded=1;arcSize=6;" value="HISTORIQUE_STREAK" vertex="1">
-          <mxGeometry height="130" width="270" x="2300" y="40" as="geometry" />
+          <mxGeometry height="130" width="270" x="1790" y="38" as="geometry" />
         </mxCell>
         <mxCell id="cfHFRaW0xFp3bBvrBKP4-316" parent="cfHFRaW0xFp3bBvrBKP4-315" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=#FFFFFF;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;strokeColor=#CBD5E1;" value="" vertex="1">
           <mxGeometry height="24" width="270" y="34" as="geometry" />
